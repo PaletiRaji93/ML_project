@@ -1,0 +1,74 @@
+# ============================================================
+# EyeScan AI - .gitignore
+# ============================================================
+
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+
+# ── Virtual Environments ──────────────────────────────────
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+
+# ── Datasets (too large for GitHub) ───────────────────────
+data/raw/
+data/processed/
+*.zip
+*.tar.gz
+*.tar
+
+# ── Trained Models (use Git LFS or cloud storage) ─────────
+models/*.h5
+models/*.joblib
+models/*.pkl
+models/logs/
+
+# Keep results JSON files
+!models/*.json
+!models/*.png
+
+# ── Jupyter Notebooks ─────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── IDE & OS ──────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Environment Variables ─────────────────────────────────
+.env
+.env.local
+*.env
+
+# ── Kaggle Credentials (NEVER commit) ─────────────────────
+kaggle.json
+~/.kaggle/
+
+# ── Logs ──────────────────────────────────────────────────
+logs/
+*.log
+*.jsonl
+
+# ── Streamlit cache ───────────────────────────────────────
+.streamlit/
+
+# ── Temporary files ───────────────────────────────────────
+tmp/
+temp/
+*.tmp

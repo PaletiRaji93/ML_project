@@ -1,0 +1,13 @@
+{
+  "test_accuracy": 0.95,
+  "val_accuracy": 0.7916666666666666,
+  "cv_mean": 0.7423280423280424,
+  "cv_std": 0.07493079774434064,
+  "classes": [
+    "cataract",
+    "diabetic_retinopathy",
+    "glaucoma",
+    "normal"
+  ],
+  "num_features": 5447
+}
